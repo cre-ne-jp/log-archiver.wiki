@@ -48,6 +48,28 @@ ASCII 0x03
 
 もし前景色のみが設定されていれば、背景色は同じ色のままになる。
 
+## 16進色
+
+```
+ASCII 0x04
+```
+
+> Some clients support an alternate form of conveying colours using hex codes.
+
+いくつかのクライアントは、16進コードを使う、色伝達の他の形式に対応している。
+
+> Following this character are six hex digits representing the Red, Green and Blue values of the colour to display (e.g. `FF0000` means bright red).
+
+この文字に続くのは6桁の16進数で、表示する色の赤、緑、青の値を示す（例：`FF0000` は明るい赤色を意味する）。
+
+> Keep the Forms of Color Codes section above in mind, as this method of formatting keeps these same rules – the exceptions being that `<CODE>` represents the hex color character (`0x04`) and `<COLOR>` represents a six-digit hex value as `RRGGBB`.
+
+上の「色コードの形式」節を忘れずにいてほしい。なぜならば、この書式設定方法はそれらと同じルールを保っているから―例外は `<CODE>` が16進色文字（`0x04`）を示すことと、`<COLOR>` が `RRGGBB` という6桁の16進値を示すこと。
+
+> This method of formatting is not as widely-supported as the colors above, but clients are fine to parse them without any negative effects.
+
+この書式設定方法は上の色ほど広くサポートされていないが、クライアントは悪影響を残さずにこれらを解析すればよい。
+
 # 色設定の状態変化
 
 以下は、様々な状況から色設定文字を受け取ったときに色設定がどのように変化してほしいかを、具体例としてまとめたもの。
